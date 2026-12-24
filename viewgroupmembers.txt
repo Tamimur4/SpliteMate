@@ -1,0 +1,18 @@
+Card ID: CARD-07
+Title: View Group Members
+Assigned Member: KASFIA SUZANA
+
+Description:
+Develop the View Group Members screen for SplitMate so users can inspect current group members and their roles (e.g., Admin or Member) and navigate to add more members.   
+
+Tasks:
+Build the View Group Members view inside the shared SplitMate layout.
+Render the member list showing names and roles (such as Mahadi - Admin, Suzana - Member, Tamimur - Member).
+Add the Add Member action to open the member invitation flow.
+Handle empty or updated membership lists cleanly.
+
+Definition of Done:
+All group members and their assigned roles display accurately.
+Selecting Add Member routes to the Add Group Members workflow.
+Sidebar navigation behaves consistently.
+The feature is tested before submission.   

@@ -1,0 +1,18 @@
+Card ID: CARD-10
+Title: Select Expense Category
+Assigned Member: KASFIA SUZANA
+
+Description:
+Develop the Select Expense Category screen for SplitMate so users can choose a category (such as Rent, Groceries, Utilities, or Meals) when recording an expense.   
+
+Tasks:
+Create the Select Expense Category view inside the shared SplitMate layout.
+Display selectable categories including Rent, Groceries, Utilities, and Meals.
+Implement the Select Category action to apply the chosen category to the expense.
+Support clear visual selection states and keyboard/pointer accessibility.
+
+Definition of Done:
+Users can select a category and confirm it via Select Category.
+The chosen category carries over accurately to the expense record.
+Navigation and layout remain consistent.
+The feature is tested before submission.

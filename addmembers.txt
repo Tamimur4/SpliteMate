@@ -1,0 +1,18 @@
+Card ID: CARD-06
+Title: Add Members to Group
+Assigned Member: KASFIA SUZANA
+
+Description:
+Develop the Add Group Members screen for SplitMate so users can invite new members to a group (such as "Roommates") by email within the shared navigation layout.   
+
+Tasks:
+Build the Add Group Members interface displaying the target Group Name and shared SplitMate sidebar navigation.
+Add a Member Email input field with validation for format and duplicates.
+Implement the Send Invite action with confirmation and error feedback.
+Connect invitations to the group membership workflow.
+
+Definition of Done:
+Users can enter a valid email address and send an invite for the selected group.
+Invalid or empty email inputs are handled appropriately.
+Navigation links remain consistent across the screen.
+The feature is tested before submission.  

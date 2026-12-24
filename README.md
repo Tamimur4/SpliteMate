@@ -10,14 +10,9 @@ easy to adapt based on feedback, and keeps users' personal and payment records s
 
 ### Team Members
 1.Tamimur Rahman
-
-
 2.Asid Fuad
-
 3.Ahsan Hasib Mahi
-
 4.Kasfia Suzana
-
 5. Mahadi Hasan Emon
 
 ### Main Features

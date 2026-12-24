@@ -1,0 +1,21 @@
+Card ID: CARD-16
+Title: Request Payment
+Assigned Member: MAHADI HASAN EMON
+
+Description:
+Develop the payment request functionality for SplitMate so users can submit payment requests 
+with a BDT amount and message using the Request Payment interface (accessible from the shared SplitMate sidebar navigation).   
+
+
+Tasks:
+Build the Request Payment screen with the shared SplitMate navigation sidebar (Dashboard, My Profile, Create Group, 
+Expenses, Payments, Reports, Security, Logout).
+Implement the Request Form with an Amount (BDT) input, a Message field, and a Send Request action.
+Validate entered details and display clear confirmation or error feedback.
+Connect request submission to the backend/state store.
+
+Definition of Done:
+Users can enter an amount in BDT and a message, then send a payment request.
+Invalid or missing form inputs are handled and rejected cleanly.
+Shared navigation links work consistently from the Request Payment screen.
+The feature is tested before submission

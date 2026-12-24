@@ -1,0 +1,19 @@
+Card ID: CARD-17
+Title: Track Group Payments
+Assigned Member: MAHADI HASAN EMON
+
+Description:
+Develop the Track Payments interface for SplitMate so members can view pending payment entries
+(such as member name, BDT amount, and Pending status) and open payment details via View Payments.   
+
+Tasks:
+Build the Track Payments view inside the shared SplitMate layout.
+Render member payment rows showing name, BDT amount, and status (e.g., Pending).
+Add the View Payments action to inspect payment details.
+Sync displayed balances and statuses with recorded group transactions.
+
+Definition of Done:
+Pending group payments display accurate names, BDT amounts, and statuses.
+Selecting View Payments opens the corresponding payment details.
+Empty or updated states render without layout issues.
+The feature is tested before submission.

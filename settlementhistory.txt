@@ -1,0 +1,19 @@
+Card ID: CARD-19
+Title: View Settlement History
+Assigned Member: MAHADI HASAN EMON
+
+Description:
+Develop the Settlement History interface for SplitMate so users can review chronological settled transfers
+(date, sender, recipient, BDT amount) and export the history.   
+
+Tasks:
+Build the Settlement History view listing completed transfers with date, payer, recipient, and BDT amount.
+Implement the Export History action for downloading or exporting records.
+Preserve historical entries as accurate, read-only records.
+Handle empty history states cleanly.
+
+Definition of Done:
+Completed settlements render in chronological order with accurate BDT amounts.
+Export History generates the expected output without errors.
+Historical records are not accidentally mutated by UI actions.
+The feature is tested before submission.

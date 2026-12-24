@@ -1,0 +1,19 @@
+Card ID: CARD-18
+Title: Mark Payment as Settled
+Assigned Member: MAHADI HASAN EMON
+
+Description:
+Develop the Settle Payments screen for SplitMate so users can settle an owed balance by confirming 
+the recipient ("Pay to"), BDT amount, and Payment Method, then mark it as settled.   
+
+Tasks:
+Create the Settle Payments interface with Pay to recipient, Amount (BDT), and Payment Method controls.
+Implement the Mark Settled action to record settlement status.
+Update pending balances and prevent duplicate or invalid settlements.
+Provide clear confirmation and error messages after settling.
+
+Definition of Done:
+Users can select a payment method and mark a payment as settled.
+Recipient, BDT amount, and settlement state persist accurately.
+Invalid or already-settled entries are handled appropriately.
+The feature is tested before submission

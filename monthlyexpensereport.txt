@@ -1,0 +1,19 @@
+Card ID: CARD-20
+Title: Generate Monthly Expense Reports
+Assigned Member: MAHADI HASAN EMON
+
+Description:
+Develop the Monthly Expense Report screen for SplitMate so users can review categorized monthly spending
+(such as Rent, Groceries, and Utilities in BDT for a selected month) and download the report.   
+
+Tasks:
+Create the Monthly Expense Report interface displaying the selected month (e.g., December 2026) and category breakdowns in BDT.
+Aggregate category totals from recorded expenses and payments.
+Implement the Download Report action to export the monthly summary.
+Handle months with missing or zero expense data gracefully.
+
+Definition of Done:
+Monthly report displays accurate month context and BDT category totals.
+Download Report completes with valid report data.
+Missing or empty month data is handled without crashing.
+The feature is tested before submission.

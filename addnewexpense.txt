@@ -1,18 +1,18 @@
-Card ID: CARD-07
-Title: View Group Members
+Card ID: CARD-09
+Title: Add New Expense
 Assigned Member: KASFIA SUZANA
 
 Description:
-Develop the View Group Members screen for SplitMate so users can inspect current group members and their roles (e.g., Admin or Member) and navigate to add more members.   
+Develop the Add Expense form for SplitMate so users can log shared expenses with Expense Title, Amount (BDT), Paid By, and Date, then persist them.   
 
 Tasks:
-Build the View Group Members view inside the shared SplitMate layout.
-Render the member list showing names and roles (such as Mahadi - Admin, Suzana - Member, Tamimur - Member).
-Add the Add Member action to open the member invitation flow.
-Handle empty or updated membership lists cleanly.
+Build the Add Expense screen with inputs for Expense Title, Amount (BDT), Paid By, and Date.
+Validate required fields, positive BDT amounts, and valid dates.
+Implement the Save Expense action with success and error messages.
+Link saved expenses to group balances and history.
 
 Definition of Done:
-All group members and their assigned roles display accurately.
-Selecting Add Member routes to the Add Group Members workflow.
-Sidebar navigation behaves consistently.
-The feature is tested before submission.   
+Users can save valid expenses with title, BDT amount, payer, and date.
+Invalid or missing inputs are rejected with clear messages.
+Saved expenses appear in group expense records.
+The feature is tested before submission.  

@@ -1,4 +1,4 @@
-### SplitMate
+### SplitMate -- Expense Management System.
 SplitMate is a shared expense management system designed for university students, 
 roommates, and friends in Bangladesh who need a reliable way to track shared living costs such as rent, 
 utilities, food, and internet. By replacing manual calculations and notebooks, 

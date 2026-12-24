@@ -1,0 +1,18 @@
+Card ID: CARD-09
+Title: Add New Expense
+Assigned Member: KASFIA SUZANA
+
+Description:
+Develop the Add Expense form for SplitMate so users can log shared expenses with Expense Title, Amount (BDT), Paid By, and Date, then persist them.   
+
+Tasks:
+Build the Add Expense screen with inputs for Expense Title, Amount (BDT), Paid By, and Date.
+Validate required fields, positive BDT amounts, and valid dates.
+Implement the Save Expense action with success and error messages.
+Link saved expenses to group balances and history.
+
+Definition of Done:
+Users can save valid expenses with title, BDT amount, payer, and date.
+Invalid or missing inputs are rejected with clear messages.
+Saved expenses appear in group expense records.
+The feature is tested before submission.  

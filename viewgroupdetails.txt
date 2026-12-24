@@ -1,0 +1,18 @@
+Card ID: CARD-08
+Title: View Group Details
+Assigned Member: KASFIA SUZANA
+
+Description:
+Develop the View Group Details screen for SplitMate so users can review core group metadata—name, member count, and description—and access group management controls.   
+
+Tasks:
+Create the View Group Details interface showing Group name, Member count, and Description.
+Add the Manage Group action for administrative or configuration tasks.
+Sync displayed counts and descriptions with backend group state.
+Ensure fallback handling for missing or long descriptions.
+
+Definition of Done:
+Group name, member count, and description render accurately.
+Selecting Manage Group opens the expected management options.
+Shared navigation works without layout breaks.
+The feature is tested before submission.   
